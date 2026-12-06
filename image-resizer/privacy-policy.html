@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Image Resizer | ByteGif</title>
-  <meta name="description" content="Privacy Policy for Image Resizer by ByteGif. Learn how your data is handled when using our app.">
+  <meta name="description" content="Privacy Policy for Image Resizer by ByteGif, covering local image editing, on-device AI background removal, and third-party advertising.">
   <link rel="canonical" href="https://bytegif.com/image-resizer/privacy-policy.html">
   <link rel="icon" href="../images/favicon-16.png" sizes="16x16" type="image/png">
   <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
@@ -61,7 +61,7 @@
       <div class="policy-header">
         <img src="../images/image-resizer.webp" alt="Image Resizer app icon" class="app-logo">
         <h1>Privacy Policy for Image Resizer</h1>
-        <p class="last-updated">Last updated: August 10, 2026</p>
+        <p class="last-updated">Last updated: December 6, 2026</p>
       </div>
 
       <section class="policy-section">
@@ -70,13 +70,21 @@
 
       <section class="policy-section">
         <h2>1. Information We Collect and Access</h2>
-        <p>Image Resizer is primarily a local offline utility designed to respect your privacy. We do not collect or store your personal identity information on external servers.</p>
+        <p>Image Resizer is a local offline utility designed to respect your privacy. We do not collect, transmit, or store your personal identity information or photos on external servers.</p>
 
         <h3>A. Local Media and Storage Access</h3>
-        <p>To provide image resizing, cropping, and compression features, the App requests permission to access photos and storage on your device:</p>
+        <p>To provide background removal, cropping, rotation, resizing, compression, and format conversion features, the App requests permission to access photos and storage on your device:</p>
         <ul>
           <li><strong>Photo Library / Media Storage:</strong> Used only to let you select, edit, and save images within the App.</li>
           <li><strong>Local Storage:</strong> Edited images and app settings are stored locally on your device only.</li>
+          <li><strong>EXIF Metadata:</strong> You can choose whether to preserve or strip EXIF metadata (such as camera details and GPS location) locally when exporting images.</li>
+        </ul>
+
+        <h3>B. On-Device AI Processing</h3>
+        <p>The App includes an offline AI background removal feature powered by a local machine learning model (<code>u2netp.onnx</code>) bundled inside the App:</p>
+        <ul>
+          <li>All AI segmentation and background removal happen 100% locally on your device.</li>
+          <li>Your photos are never uploaded to external AI servers, third-party APIs, or cloud storage, and are never used to train AI models.</li>
         </ul>
       </section>
 
@@ -163,5 +171,4 @@
     });
   </script>
 </body>
-
 </html>
