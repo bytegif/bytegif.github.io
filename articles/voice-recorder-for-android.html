@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Recorder for Android: Background Recording, Volume Boost &amp; M4A/WAV — ByteGif</title>
+  <meta name="description"
+    content="Meet Voice Recorder by ByteGif, an open-source Android app for reliable background recording, live volume boost, M4A and WAV export, file management, and private local playback.">
+  <link rel="canonical" href="https://bytegif.com/articles/voice-recorder-for-android.html">
+  <link rel="icon" href="../images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+  <meta name="theme-color" content="#fafafa">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Voice Recorder for Android: Background Recording, Volume Boost &amp; M4A/WAV">
+  <meta property="og:description"
+    content="A practical open-source Android recorder for clear, local audio capture with background controls and format choices.">
+  <meta property="og:url" content="https://bytegif.com/articles/voice-recorder-for-android.html">
+  <meta property="og:image" content="https://bytegif.com/images/voice-recorder.webp">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('bytegif-theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="article-page">
+  <header class="site-header">
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="../index.html">
+          <img src="../images/main-logo.png" alt="ByteGif logo">
+          ByteGif
+        </a>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../apps.html">Directory</a></li>
+          <li><a href="./" class="active">Articles</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-cta" href="https://github.com/abzgif/android-voice-recorder/releases/latest"
+            target="_blank" rel="noopener noreferrer">Download →</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="menu-btn" aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-detail-wrap">
+      <div class="article-breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="./">Articles</a>
+        <span>/</span>
+        <span>Voice Recorder</span>
+      </div>
+
+      <div class="article-header">
+        <div class="article-meta-row">
+          <span class="article-card__tag">Android &amp; Audio</span>
+          <span class="article-card__time">6 min read</span>
+          <span class="article-card__time">Published Dec 9, 2026</span>
+        </div>
+        <h1>Voice Recorder for Android: A Simple, Private Way to Capture Audio</h1>
+        <p class="article-lead">
+          Voice Recorder is an open-source Android app for reliable background capture, live volume boost, M4A and WAV output, and straightforward management of recordings on your device.
+        </p>
+        <div class="article-author-bar">
+          <div class="article-author-info">
+            <div class="article-author-avatar">BG</div>
+            <div>
+              <strong>ByteGif Editorial</strong>
+              <div style="font-size: 12px; color: var(--text-soft);">Mobile &amp; Audio Team</div>
+            </div>
+          </div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px;">Product Overview</span>
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>
+          A recorder should stay out of the way until you need it, then make it easy to start, monitor, pause, and find what you captured. <strong>Voice Recorder</strong> follows that idea with a compact Jetpack Compose interface and focused controls for Android. It is built for lectures, interviews, meetings, voice notes, and quick ideas rather than a large multi-track recording studio workflow.
+        </p>
+
+        <p>
+          The app is open source and distributed from the <a href="https://github.com/abzgif/android-voice-recorder" target="_blank" rel="noopener noreferrer">android-voice-recorder GitHub repository</a>. It requires Android 8.0 or later and is currently built with Kotlin and Jetpack Compose.
+        </p>
+
+        <div class="app-spotlight">
+          <div class="app-spotlight__header">
+            <div class="app-spotlight__brand">
+              <img class="app-spotlight__icon" src="../images/voice-recorder.webp" alt="Voice Recorder app icon">
+              <div class="app-spotlight__title-wrap">
+                <h4>Voice Recorder</h4>
+                <div class="app-spotlight__tagline">Open-source Android recorder · Kotlin + Jetpack Compose</div>
+              </div>
+            </div>
+            <span class="app-spotlight__badge">Open Source</span>
+          </div>
+          <p class="app-spotlight__content">
+            Record from the notification, microphone, or lock screen while the app stays active in the background. Choose AAC M4A for compact files or 16-bit PCM WAV for an uncompressed recording.
+          </p>
+          <ul class="app-spotlight__highlights">
+            <li>Foreground-service recording with pause, resume, elapsed time, and stop controls</li>
+            <li>Live 1.0x to 4.0x volume boost with a software soft-clipping limiter</li>
+            <li>AAC M4A or uncompressed 16-bit PCM WAV output</li>
+            <li>Animated built-in player with scrubbing and playback-speed controls</li>
+            <li>Local save-folder selection, rename, share, batch select, and deletion</li>
+          </ul>
+          <div class="app-spotlight__actions">
+            <a href="../voice-recorder/" class="btn-primary">Explore Voice Recorder →</a>
+            <a href="https://github.com/abzgif/android-voice-recorder/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-ghost">Download latest release →</a>
+          </div>
+        </div>
+
+        <h2>Keep recording when the screen turns off</h2>
+        <p>
+          Long recordings are more likely to be useful when the app remains active outside the foreground. Voice Recorder uses a foreground service so Android can keep the recording session running when you turn off the screen or switch to another app. A persistent notification shows the elapsed time and recording controls, including boost status, Pause/Resume, and Stop.
+        </p>
+
+        <p>
+          This notification model is important for both control and transparency: Android can distinguish the active microphone session from ordinary background work. Your device may also prompt you to allow notification permission on Android 13 and later.
+        </p>
+
+        <div class="article-callout tip">
+          <div class="article-callout__title">
+            <span>💡</span> Device behavior can vary
+          </div>
+          <p>
+            Battery-saving settings, manufacturer task managers, and Android app restrictions can affect every foreground recorder. For important sessions, add Voice Recorder to your device's battery or background-execution allowlist if it closes unexpectedly.
+          </p>
+        </div>
+
+        <h2>Boost quiet voices without immediate clipping</h2>
+        <p>
+          The app provides real-time volume boost from <strong>1.0x to 4.0x</strong>, up to approximately +12 dB. Its default level is 2.5x, or about +8 dB. When a device supports Automatic Gain Control and NoiseSuppressor, Voice Recorder can use those Android audio processors together with a 16-bit PCM software gain stage.
+        </p>
+
+        <p>
+          A custom tanh soft-clipping limiter is intended to smooth peaks that would otherwise become harsh digital distortion. Boost is most useful for quiet voice sources, but it cannot restore detail that was never captured. For the cleanest result, place the phone consistently, reduce room noise, and leave enough distance to avoid breath and plosive peaks.
+        </p>
+
+        <h2>Choose M4A for space or WAV for lossless PCM</h2>
+        <div class="article-table-wrap">
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th>Format</th>
+                <th>Encoding</th>
+                <th>Approximate size</th>
+                <th>Best use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="featured-row">
+                <td><strong>M4A</strong></td>
+                <td>AAC, 128 kbps</td>
+                <td>About 1 MB/minute</td>
+                <td>Notes, meetings, daily voice capture</td>
+              </tr>
+              <tr>
+                <td><strong>WAV</strong></td>
+                <td>16-bit PCM, 44.1 kHz</td>
+                <td>About 5.3 MB/minute</td>
+                <td>Uncompressed archival and further editing</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          M4A is a practical default when storage or sharing size matters. WAV is larger but preserves uncompressed 16-bit PCM audio for downstream audio software. The exact file size can vary slightly with encoding behavior and recording duration.
+        </p>
+
+        <h2>A mini player with useful playback controls</h2>
+        <p>
+          Recorded files do not need to leave the app for basic review. Voice Recorder includes a docked mini player with a live animated waveform, tap-or-drag seeking, five-second rewind, and Play/Pause. Playback speed can be switched between 0.75x, 1.0x, 1.25x, 1.5x, and 2.0x.
+        </p>
+
+        <p>
+          Faster playback is useful for listening through a long lecture or meeting, while 0.75x can make quick speech easier to inspect. The player remains connected to the device's local recordings rather than relying on a separate cloud library.
+        </p>
+
+        <h2>Manage recordings locally</h2>
+        <p>
+          Each recording includes date and time metadata, and every file has a menu for Rename, Share, Select, and Delete. Long-pressing a recording enables multi-select, with a Select All option available for batch sharing or deletion.
+        </p>
+
+        <p>
+          By default, the app uses the Android app recordings directory. It can also open an Android folder-selection dialog and save to a custom location selected through Storage Access Framework. Resetting the folder returns it to the default location.
+        </p>
+
+        <h2>Privacy and permissions</h2>
+        <p>
+          Voice Recorder stores audio locally and does not send recordings to a ByteGif server. The microphone permission is required for capture. Depending on Android version, notification permission is needed for the foreground recording controls, and storage access may be required for a custom save folder.
+        </p>
+
+        <p>
+          Sharing is explicit: a recording is sent to the app or service that you select using Android's share interface. The app's data can be removed through Android settings or by uninstalling it.
+        </p>
+
+        <div class="article-callout warning">
+          <div class="article-callout__title">
+            <span>⚠️</span> Recording laws and consent
+          </div>
+          <p>
+            Audio laws vary by location, and many jurisdictions require the consent of one or all participants. Ask for permission before recording meetings, interviews, or other people in settings where consent is needed.
+          </p>
+        </div>
+
+        <h2>Who is Voice Recorder for?</h2>
+        <p>
+          Voice Recorder is a strong fit for Android users who want a lightweight, open-source recorder with useful notification controls and no large editing surface. Its most distinctive strengths are background and lock-screen operation, adjustable volume processing, custom save folders, and a built-in review player.
+        </p>
+
+        <p>
+          It is less intended for musicians needing multitrack editing, sample-accurate post-production, or advanced project effects. For that kind of work, a dedicated audio editor is a better tool. For everyday spoken audio, Voice Recorder keeps the capture-to-review process direct and local.
+        </p>
+
+        <div class="article-footer-card">
+          <img src="../images/main-logo.png" alt="ByteGif studio logo" class="bio-avatar">
+          <div>
+            <h4>About ByteGif Software Studio</h4>
+            <p>
+              ByteGif builds practical apps and privacy-first tools for Android, macOS, Windows, Linux, and the web.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/main-logo.png" alt="ByteGif logo">
+        ByteGif
+      </a>
+      <p>© 2026 ByteGif. Practical guides for thoughtful software.</p>
+      <div class="foot-links">
+        <a href="../index.html">Home</a>
+        <a href="../apps.html">Apps</a>
+        <a href="./">Articles</a>
+        <a href="mailto:bytegif@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.querySelector('.theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const root = document.documentElement;
+          const current = root.getAttribute('data-theme');
+          const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = current ? current === 'dark' : systemDark;
+          const next = isDark ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('bytegif-theme', next);
+        });
+      }
+
+      const menuBtn = document.querySelector('.menu-btn');
+      const navUl = document.querySelector('nav ul');
+      if (menuBtn && navUl) {
+        menuBtn.addEventListener('click', () => {
+          navUl.classList.toggle('active');
+          menuBtn.textContent = navUl.classList.contains('active') ? '✕' : '☰';
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
