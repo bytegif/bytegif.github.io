@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toory — Offline Graphic Design Studio | ByteGif</title>
+  <meta name="description"
+    content="Create, edit, and export graphic designs locally with Toory. A privacy-first, open-source design studio for macOS, Android, iOS, Windows, and Linux.">
+  <link rel="canonical" href="https://bytegif.com/toory/">
+  <link rel="icon" href="../images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+  <meta name="theme-color" content="#fafafa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Toory — Offline Graphic Design Studio">
+  <meta property="og:description"
+    content="Create multi-page designs and run optional AI tools entirely on your device.">
+  <meta property="og:url" content="https://bytegif.com/toory/">
+  <meta property="og:image" content="https://bytegif.com/images/toory.webp">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('bytegif-theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="/">
+          <img src="../images/main-logo.png" alt="ByteGif logo">
+          ByteGif
+        </a>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/apps.html">Apps</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#ai-tools">AI Tools</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-cta" href="#features">Explore Toory →</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="menu-btn" aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="app-hero">
+      <div class="wrap app-hero-inner">
+        <div class="eyebrow"><span class="dot"></span> OFFLINE GRAPHIC DESIGN STUDIO</div>
+        <div class="app-icon-wrap">
+          <img src="../images/toory.webp" alt="Toory app icon">
+        </div>
+        <h1>Design freely.<br><span class="accent">Keep everything local.</span></h1>
+        <p class="lead">
+          Toory is an open-source, cross-platform graphic design studio built with Flutter.
+          Create multi-page designs, arrange layers, edit text and shapes, and export your work
+          without accounts, subscriptions, or cloud uploads.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="#features">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 21V9"/>
+            </svg>
+            Explore the features
+          </a>
+          <a class="btn-ghost" href="privacy-policy.html">Privacy Policy</a>
+        </div>
+        <div class="download-details" aria-label="Key product details">
+          <span>Works offline</span>
+          <span>Open source</span>
+          <span>No account</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow"><span class="dot"></span> FEATURES</div>
+          <h2>A complete canvas, kept on your device.</h2>
+          <p>Move from a preset or template to a polished, multi-page design with a responsive editing workflow.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M9 21V9"/>
+              </svg>
+            </div>
+            <h3>Multi-page designs</h3>
+            <p>Start from practical presets or templates, use custom pixel dimensions, and duplicate or delete pages as your idea evolves.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+              </svg>
+            </div>
+            <h3>Text, shapes, and layers</h3>
+            <p>Build layouts with text, geometric shapes, and local images. Rearrange layers and keep your projects organized in one editor.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <polyline points="21 15 16 10 5 21"/>
+              </svg>
+            </div>
+            <h3>Local assets that persist</h3>
+            <p>Uploaded photos stay available across app restarts. Import, save, and reopen portable <code>.toory</code> project archives.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <path d="M5 21h14"/>
+              </svg>
+            </div>
+            <h3>Flexible exports</h3>
+            <p>Save designs locally as PNG, JPG, WebP, PDF, or a portable <code>.toory</code> project file for editing later.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <path d="M8 8h8M8 12h5M8 16h8"/>
+              </svg>
+            </div>
+            <h3>Responsive editing</h3>
+            <p>Use the same focused workspace across macOS, Android, iOS, Windows, and Linux with light and dark themes.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Privacy by design</h3>
+            <p>No analytics, ads, telemetry, accounts, or server-side image processing. Your projects and designs stay under your control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-tools" class="features-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow"><span class="dot"></span> ON-DEVICE AI</div>
+          <h2>Optional AI tools. Completely local.</h2>
+          <p>Models download on demand, are verified with SHA-256 checksums, and run with ONNX Runtime after they reach your device.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Background Remover</h3>
+            <p>Remove image backgrounds with BRIA RMBG-1.4. The model runs locally and never sends your photo to a server.</p>
+          </article>
+          <article class="feature-card">
+            <h3>AI Upscaler</h3>
+            <p>Increase image detail with 4xLSDIRCompactv2 at 2× or 4× scale, using a local ONNX inference engine.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Magic Eraser</h3>
+            <p>Remove unwanted areas from an image with MI-GAN v2, then continue editing the result on your device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <div class="wrap">
+        <div class="cta">
+          <div class="eyebrow"><span class="dot"></span> CROSS-PLATFORM</div>
+          <h2>Made for every kind of canvas.</h2>
+          <p>Toory is designed for macOS, Windows, Linux, Android, and iOS, with a consistent editor and a responsive layout for each platform.</p>
+          <div class="steps-grid">
+            <div class="step-card">
+              <strong>macOS</strong>
+              <p>Native desktop design workspace for macOS 14 and newer.</p>
+            </div>
+            <div class="step-card">
+              <strong>Windows</strong>
+              <p>Flutter desktop build for everyday Windows workstations.</p>
+            </div>
+            <div class="step-card">
+              <strong>Linux</strong>
+              <p>Desktop package for supported Linux distributions.</p>
+            </div>
+            <div class="step-card">
+              <strong>Android</strong>
+              <p>Mobile and tablet design app for Android 7.0 and newer.</p>
+            </div>
+            <div class="step-card">
+              <strong>iOS</strong>
+              <p>Native design editor for iPhone and iPad devices.</p>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-primary" href="mailto:bytegif@gmail.com">Contact ByteGif</a>
+          </div>
+          <div class="cta-mail">
+            Ask about availability and releases for your platform.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" style="padding-top: 40px;">
+      <div class="wrap">
+        <div class="cta">
+          <div class="eyebrow"><span class="dot"></span> OPEN SOURCE</div>
+          <h2>Built in the open. Ready to explore.</h2>
+          <p>Toory is MIT licensed and welcomes bug reports, feature suggestions, and contributions.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="mailto:bytegif@gmail.com?subject=Toory%20Contributions">Contribute</a>
+            <a class="btn-ghost" href="mailto:bytegif@gmail.com?subject=Toory%20Feedback">Send feedback</a>
+          </div>
+          <div class="cta-mail">
+            Licensed under the MIT License.
+            See the project repository for source and setup details.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="/">
+        <img src="../images/main-logo.png" alt="ByteGif logo">
+        ByteGif
+      </a>
+      <p>© 2026 Toory by ByteGif.</p>
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="/apps.html">Apps</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:bytegif@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.querySelector('.theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const root = document.documentElement;
+          const current = root.getAttribute('data-theme');
+          const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = current ? current === 'dark' : systemDark;
+          const next = isDark ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('bytegif-theme', next);
+        });
+      }
+
+      const menuBtn = document.querySelector('.menu-btn');
+      const navUl = document.querySelector('nav ul');
+
+      if (menuBtn && navUl) {
+        menuBtn.addEventListener('click', () => {
+          navUl.classList.toggle('active');
+          menuBtn.textContent = navUl.classList.contains('active') ? '✕' : '☰';
+        });
+
+        navUl.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navUl.classList.remove('active');
+            menuBtn.textContent = '☰';
+          });
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
